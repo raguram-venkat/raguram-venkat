@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+- 🔭 I’m currently learning the wonders of software engineering, being a math guy all my life.
+- Data Engineer @ Guardian
+- Things I love:
+  - Mathematics 📐e = ∑∞ⁿ⁼⁰ ¹ₙ🤓
+  - Football & Racquet Sports ⚽ 🏸 🏓
+  - Programming 👨‍💻
+  - Movies, Series & Anime 🎬 🍿 
+- 📫 How to reach me:
+  - [Gmail 📩](raguram4123@gmail.com)
+  - [LinkedIn ℹ️](https://www.linkedin.com/in/raguram-venkatesan-a25b17217/)
 <!--
 **raguram-venkat/raguram-venkat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
