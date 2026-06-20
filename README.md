@@ -1,11 +1,11 @@
 ## Hi there 👋
 
-- 🔭 I’m currently learning the wonders of software engineering, being a math guy all my life.
+- 🔭 A very curious and passionate math guy turned tech guy
 - Data Engineer @ Guardian
 - Things I love:
   - Mathematics 📐e = ∑∞ⁿ⁼⁰ ¹ₙ🤓
-  - Football & Racquet Sports ⚽ 🏸 🏓
   - Programming 👨‍💻
+  - Football & Racquet Sports ⚽ 🏸 🏓
   - Movies, Series & Anime 🎬 🍿 
 - 📫 How to reach me:
   - [Gmail 📩](raguram4123@gmail.com)
